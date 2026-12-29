@@ -27,4 +27,4 @@ Develop programming fundamentals, logical thinking, problem-solving and version 
 
 ## Progress
 
-Week 1 activities and supporting evidence will be documented in this repository.
+Week 1 activities and supporting evidence will be documented in this repository.  
